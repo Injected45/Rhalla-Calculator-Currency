@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!--
+    Replaced by the value of `flutter build web --base-href`. It must start
+    and end with "/"; for GitHub Pages it is "/<repository name>/".
+  -->
+  <base href="/Rhalla-Calculator-Currency/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="حاسبة الرحالة لأسعار البيع">
+  <meta name="theme-color" content="#00664F">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="حاسبة الرحالة">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>حاسبة الرحالة</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #EEF5F1; }
+    #loading {
+      position: fixed; inset: 0; display: flex; align-items: center;
+      justify-content: center; font: 18px sans-serif; color: #00664F;
+    }
+  </style>
+</head>
+<body>
+  <!-- Shown while the app downloads; removed when its first frame is drawn. -->
+  <div id="loading">جارٍ تحميل حاسبة الرحالة…</div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var loading = document.getElementById('loading');
+      if (loading) loading.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
